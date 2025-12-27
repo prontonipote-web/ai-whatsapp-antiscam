@@ -1,0 +1,6 @@
+flask
+requests
+openai
+psycopg2-binary
+stripe
+gunicorn
